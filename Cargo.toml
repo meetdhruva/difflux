@@ -46,10 +46,10 @@ tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
 mimalloc = "0.1.52"
 
 # gui
-eframe = "0.37"
-egui = "0.37"
+eframe = "0.38"
+egui = "0.38"
 egui_extras = "0.37"
-egui_kittest = "0.37"
+egui_kittest = "0.38"
 rfd = "0.17"
 
 # dev
